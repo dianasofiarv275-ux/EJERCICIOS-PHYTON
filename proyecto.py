@@ -4,7 +4,7 @@
 # Programa: Ingenieria de Sistemas
 # Código Fuente: autoría propia
 # ===================================================
-
+# prueba commit 2
 
 import datetime
 import logging
